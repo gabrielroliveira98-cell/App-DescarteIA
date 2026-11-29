@@ -6,6 +6,8 @@
 
 > 🌐 **API no ar:** https://app-descarteia.onrender.com (teste rápido: [`/saude`](https://app-descarteia.onrender.com/saude) · documentação: [`/docs`](https://app-descarteia.onrender.com/docs))
 >
+> 🎥 **Vídeo da Entrega 5 (API e banco na nuvem + SaaS):** https://drive.google.com/file/d/1fJa7-Ig1mEc9rz3X75lMJ7or0H58sbYQ/view?usp=sharing
+>
 > 🎥 **Vídeo da Entrega 4 (app conversando com a API):** https://drive.google.com/file/d/10YCbyaV_uLVKDlQfTbUGPQIIujuLbpcg/view?usp=sharing
 
 ## ODS Escolhido
